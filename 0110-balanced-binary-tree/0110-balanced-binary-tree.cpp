@@ -13,17 +13,17 @@ class Solution {
 private:
     int isBalancedUtil(TreeNode* root) {
         if(!root) return 0;
-        int isLeftBalanced = isBalancedUtil(root->left);
-        if(isLeftBalanced == -1) return -1;
-        int isRightBalanced = isBalancedUtil(root->right);
-        if(isRightBalanced == -1) return -1;
-        if(abs(isLeftBalanced - isRightBalanced) > 1) return -1;
-        return 1 + max(isLeftBalanced, isRightBalanced);
+        int left = isBalancedUtil(root->left);
+        if(left == -1) return -1;
+        int right = isBalancedUtil(root->right);
+        if(right == -1) return -1;
+        if(abs(left-right) > 1) return -1;
+        return 1 + max(left, right);
     }
 
 public:
     bool isBalanced(TreeNode* root) {
-        if(!root) return true;
-        return isBalancedUtil(root) != -1;
+        int ans = isBalancedUtil(root);
+        return ans != -1;
     }
 };
