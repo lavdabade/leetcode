@@ -17,16 +17,17 @@ public:
         while(true) {
             if(root) {
                 st.push(root);
-                root = root->left;
+                root = root->right;
             }
             else {
                 if(st.empty()) break;
                 root = st.top();
                 st.pop();
                 ans.push_back(root->val);
-                root = root->right;
+                root = root->left;
             }
         }
+        reverse(ans.begin(), ans.end());
         return ans;
     }
 };
