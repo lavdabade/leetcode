@@ -12,26 +12,22 @@
 class Solution {
 public:
     vector<vector<int>> levelOrder(TreeNode* root) {
-        vector<vector<int>> levelOrderTraversal;
-        if(!root) return levelOrderTraversal;
+        vector<vector<int>> ans;
+        if(!root) return ans;
         queue<TreeNode*> q;
         q.push(root);
         while(!q.empty()) {
-            int qSize = q.size();
-            vector<int> currentLevelNode;
-            while(qSize--) {
+            int size = q.size();
+            vector<int> curr;
+            while(size--) {
                 TreeNode* node = q.front();
                 q.pop();
-                currentLevelNode.push_back(node->val);
-                if(node->left) {
-                    q.push(node->left);
-                }
-                if(node->right) {
-                    q.push(node->right);
-                }
+                curr.push_back(node->val);
+                if(node->left) q.push(node->left);
+                if(node->right) q.push(node->right);
             }
-            levelOrderTraversal.push_back(currentLevelNode);
+            ans.push_back(curr);
         }
-        return levelOrderTraversal;
+        return ans;
     }
 };
