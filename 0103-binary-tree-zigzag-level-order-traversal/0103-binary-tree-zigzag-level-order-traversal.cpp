@@ -12,30 +12,25 @@
 class Solution {
 public:
     vector<vector<int>> zigzagLevelOrder(TreeNode* root) {
-        vector<vector<int>> zigzagLevelOrderTraversal;
-        if(!root) return zigzagLevelOrderTraversal;
+        vector<vector<int>> ans;
+        if(!root) return ans;
         queue<TreeNode*> q;
-        q.push(root);
         bool leftToRight = true;
+        q.push(root);
         while(!q.empty()) {
-            int qSize = q.size();
-            vector<int> currentLevelNode(qSize);
-            int processNodeCnt = 0;
-            while(qSize--) {
+            int size = q.size();
+            int vSize = size;
+            vector<int> curr(vSize);
+            while(size--) {
                 TreeNode* node = q.front();
                 q.pop();
-                currentLevelNode[leftToRight ? processNodeCnt : qSize] = node->val;
-                if(node->left) {
-                    q.push(node->left);
-                }
-                if(node->right) {
-                    q.push(node->right);
-                }
-                processNodeCnt++;
+                curr[leftToRight ? vSize - size - 1 : size] = node->val;
+                if(node->left) q.push(node->left);
+                if(node->right) q.push(node->right);
             }
             leftToRight = !leftToRight;
-            zigzagLevelOrderTraversal.push_back(currentLevelNode);
+            ans.push_back(curr);
         }
-        return zigzagLevelOrderTraversal;
+        return ans;
     }
 };
