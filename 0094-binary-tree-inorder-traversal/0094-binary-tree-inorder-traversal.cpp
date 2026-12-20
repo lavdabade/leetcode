@@ -10,18 +10,30 @@
  * };
  */
 class Solution {
-private:
-    void inorderTraversal(TreeNode* root, vector<int> &ans) {
-        if(!root) return;
-        inorderTraversal(root->left, ans);
-        ans.push_back(root->val);
-        inorderTraversal(root->right, ans);
-    }
-
 public:
     vector<int> inorderTraversal(TreeNode* root) {
         vector<int> ans;
-        inorderTraversal(root, ans);
+        while(root) {
+            if(root->left) {
+                TreeNode* left = root->left;
+                while(left->right && left->right != root) {
+                    left = left->right;
+                }
+                if(left->right) {
+                    ans.push_back(root->val);
+                    root = root->right;
+                    left->right = nullptr;
+                }
+                else {
+                    left->right = root;
+                    root = root->left;
+                }
+            }
+            else {
+                ans.push_back(root->val);
+                root = root->right;
+            }
+        }
         return ans;
     }
 };
