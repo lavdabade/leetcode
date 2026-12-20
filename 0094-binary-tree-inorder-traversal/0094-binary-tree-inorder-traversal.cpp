@@ -12,69 +12,21 @@
 class Solution {
 public:
     vector<int> inorderTraversal(TreeNode* root) {
-        vector<int> inOrder;
-        while(root) {
-            TreeNode* left = root->left;
-            if(left) {
-                while(left->right && left->right != root) {
-                left = left->right;
-                }
-                if(left->right) {
-                    left->right = nullptr;
-                    inOrder.push_back(root->val);
-                    root = root->right;
-                }
-                else {
-                    left->right = root;
-                    root = root->left;
-                }
-            }
-            else {
-                inOrder.push_back(root->val);
-                root = root->right;
-            }
-        }
-        return inOrder;
-    }
-};
-
-class Solution_Iterative {
-public:
-    vector<int> inorderTraversal(TreeNode* root) {
-        vector<int> inOrder;
+        vector<int> ans;
         stack<TreeNode*> st;
         while(true) {
-            if(!root) {
-                if(st.empty()) {
-                    return inOrder;
-                }
-                root = st.top();
-                st.pop();
-                inOrder.push_back(root->val);
-                root = root->right;
-            }
-            else {
+            if(root) {
                 st.push(root);
                 root = root->left;
             }
+            else {
+                if(st.empty()) break;
+                root = st.top();
+                st.pop();
+                ans.push_back(root->val);
+                root = root->right;
+            }
         }
-        return inOrder;
-    }
-};
-
-class Solution_Recursion {
-private:
-    void inorderTraversal(TreeNode* root, vector<int> &inOrder) {
-        if(!root) return;
-        inorderTraversal(root->left, inOrder);
-        inOrder.push_back(root->val);
-        inorderTraversal(root->right, inOrder);
-    }
-
-public:
-    vector<int> inorderTraversal(TreeNode* root) {
-        vector<int> inOrder;
-        inorderTraversal(root, inOrder);
-        return inOrder;
-    }
+        return ans;
+     }
 };
