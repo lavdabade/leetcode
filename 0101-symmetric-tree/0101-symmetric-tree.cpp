@@ -15,12 +15,12 @@ private:
         if(!root1 && !root2) return true;
         if(!root1 || !root2) return false;
         return (root1->val == root2->val) 
-                && isSymmetric(root1->left, root2->right) 
-                && isSymmetric(root1->right, root2->left);
+                && (isSymmetric(root1->left, root2->right)) 
+                && (isSymmetric(root1->right, root2->left));
     }
 
 public:
     bool isSymmetric(TreeNode* root) {
-        return isSymmetric(root->left, root->right);
+        return isSymmetric(root, root);
     }
 };
