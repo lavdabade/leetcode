@@ -13,23 +13,16 @@ class Solution {
 public:
     vector<int> inorderTraversal(TreeNode* root) {
         vector<int> ans;
-        while(root) {
-            if(root->left) {
-                TreeNode* left = root->left;
-                while(left->right && left->right != root) {
-                    left = left->right;
-                }
-                if(left->right) {
-                    ans.push_back(root->val);
-                    root = root->right;
-                    left->right = nullptr;
-                }
-                else {
-                    left->right = root;
-                    root = root->left;
-                }
+        stack<TreeNode*> st;
+        while(true) {
+            if(root) {
+                st.push(root);
+                root = root->left;
             }
             else {
+                if(st.empty()) break;
+                root = st.top();
+                st.pop();
                 ans.push_back(root->val);
                 root = root->right;
             }
