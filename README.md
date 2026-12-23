@@ -28,6 +28,7 @@
 | [0188-best-time-to-buy-and-sell-stock-iv](https://github.com/lavdabade/leetcode/tree/master/0188-best-time-to-buy-and-sell-stock-iv) |
 | [0349-intersection-of-two-arrays](https://github.com/lavdabade/leetcode/tree/master/0349-intersection-of-two-arrays) |
 | [0485-max-consecutive-ones](https://github.com/lavdabade/leetcode/tree/master/0485-max-consecutive-ones) |
+| [0714-best-time-to-buy-and-sell-stock-with-transaction-fee](https://github.com/lavdabade/leetcode/tree/master/0714-best-time-to-buy-and-sell-stock-with-transaction-fee) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/lavdabade/leetcode/tree/master/2149-rearrange-array-elements-by-sign) |
 ## Linked List
 |  |
@@ -150,4 +151,9 @@
 |  |
 | ------- |
 | [0188-best-time-to-buy-and-sell-stock-iv](https://github.com/lavdabade/leetcode/tree/master/0188-best-time-to-buy-and-sell-stock-iv) |
+| [0714-best-time-to-buy-and-sell-stock-with-transaction-fee](https://github.com/lavdabade/leetcode/tree/master/0714-best-time-to-buy-and-sell-stock-with-transaction-fee) |
+## Greedy
+|  |
+| ------- |
+| [0714-best-time-to-buy-and-sell-stock-with-transaction-fee](https://github.com/lavdabade/leetcode/tree/master/0714-best-time-to-buy-and-sell-stock-with-transaction-fee) |
 <!---LeetCode Topics End-->
