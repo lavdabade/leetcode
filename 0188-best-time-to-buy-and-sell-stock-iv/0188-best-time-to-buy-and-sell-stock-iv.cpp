@@ -1,4 +1,24 @@
 class Solution {
+public:
+    int maxProfit(int k, vector<int>& prices) {
+        k*=2;
+        int n = prices.size();
+        vector<vector<int>> dp(n+1, vector<int>(k+1, 0));
+        for(int idx=n-1; idx>=0; idx--) {
+            for(int trans=1; trans<=k; trans++) {
+                if(trans%2 == 0) {
+                    dp[idx][trans] = max(dp[idx+1][trans], -prices[idx] + dp[idx+1][trans-1]);
+                }
+                else {
+                    dp[idx][trans] = max(dp[idx+1][trans], prices[idx] + dp[idx+1][trans-1]);
+                }
+            }
+        }
+        return dp[0][k];
+    }
+};
+
+class Solution_Memoisation {
 private:
     int maxProfit(int idx, int trans, int n, vector<int> &price, vector<vector<int>> &dp) {
         if(idx==n || trans==0) return 0;
