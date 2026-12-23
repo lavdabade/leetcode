@@ -1,4 +1,23 @@
 class Solution {
+public:
+    int maxProfit(vector<int>& prices, int fee) {
+        int n = prices.size();
+        vector<vector<int>> dp(n+1, vector<int>(2, 0));
+        for(int idx=n-1; idx>=0; idx--) {
+            for(int canBuy=0; canBuy<=1; canBuy++) {
+                if(canBuy == 1) {
+                    dp[idx][canBuy] = max(dp[idx+1][canBuy], -prices[idx] + dp[idx+1][1-canBuy]);
+                } 
+                else {
+                    dp[idx][canBuy] = max(dp[idx+1][canBuy], prices[idx] - fee + dp[idx+1][1-canBuy]);
+                }
+            }
+        }
+        return dp[0][1];
+    }
+};
+
+class Solution_Memoisation {
 private:
     int maxProfit(int idx, int canBuy, int fee, int n, vector<int> &prices, vector<vector<int>> &dp) {
         if(idx == n) return 0;
