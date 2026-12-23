@@ -2,6 +2,27 @@ class Solution {
 public:
     int maxProfit(vector<int>& prices, int fee) {
         int n = prices.size();
+        vector<int> prev(2, 0);
+        for(int idx=n-1; idx>=0; idx--) {
+            vector<int> curr(2, 0);
+            for(int canBuy=0; canBuy<=1; canBuy++) {
+                if(canBuy == 1) {
+                    curr[canBuy] = max(prev[canBuy], -prices[idx] + prev[1-canBuy]);
+                } 
+                else {
+                    curr[canBuy] = max(prev[canBuy], prices[idx] - fee + prev[1-canBuy]);
+                }
+            }
+            prev = curr;
+        }
+        return prev[1];
+    }
+};
+
+class Solution_Tabulation {
+public:
+    int maxProfit(vector<int>& prices, int fee) {
+        int n = prices.size();
         vector<vector<int>> dp(n+1, vector<int>(2, 0));
         for(int idx=n-1; idx>=0; idx--) {
             for(int canBuy=0; canBuy<=1; canBuy++) {
