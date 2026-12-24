@@ -3,6 +3,36 @@ public:
     int maxProfit(vector<int>& prices) {
         int coolDown = 1;
         int n = prices.size();
+        vector<int> prev2(2, 0);
+        vector<int> prev1(2, 0);
+        for(int idx=n-1; idx>=0; idx--) {
+            vector<int> curr(2, 0);
+            for(int canBuy=0; canBuy<=1; canBuy++) {
+                if(canBuy == 1) {
+                    int notBuy = prev1[canBuy];
+                    int buy = -prices[idx];
+                    if(idx+coolDown < n) buy += prev1[1-canBuy];
+                    curr[canBuy] = max(notBuy, buy);
+                }
+                else {
+                    int notSell = prev1[canBuy];
+                    int sell = prices[idx];
+                    if(idx+coolDown < n) sell += prev2[1-canBuy];
+                    curr[canBuy] = max(notSell, sell);
+                }
+            }
+            prev2 = prev1;
+            prev1 = curr;
+        }
+        return prev1[1];
+    }
+};
+
+class Solution_Tabulation {
+public:
+    int maxProfit(vector<int>& prices) {
+        int coolDown = 1;
+        int n = prices.size();
         vector<vector<int>> dp(n+1, vector<int>(2, 0));
         for(int idx=n-1; idx>=0; idx--) {
             for(int canBuy=0; canBuy<=1; canBuy++) {
