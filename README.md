@@ -30,6 +30,7 @@
 | [0349-intersection-of-two-arrays](https://github.com/lavdabade/leetcode/tree/master/0349-intersection-of-two-arrays) |
 | [0485-max-consecutive-ones](https://github.com/lavdabade/leetcode/tree/master/0485-max-consecutive-ones) |
 | [0714-best-time-to-buy-and-sell-stock-with-transaction-fee](https://github.com/lavdabade/leetcode/tree/master/0714-best-time-to-buy-and-sell-stock-with-transaction-fee) |
+| [1020-number-of-enclaves](https://github.com/lavdabade/leetcode/tree/master/1020-number-of-enclaves) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/lavdabade/leetcode/tree/master/2149-rearrange-array-elements-by-sign) |
 ## Linked List
 |  |
@@ -80,6 +81,7 @@
 | [0662-maximum-width-of-binary-tree](https://github.com/lavdabade/leetcode/tree/master/0662-maximum-width-of-binary-tree) |
 | [0863-all-nodes-distance-k-in-binary-tree](https://github.com/lavdabade/leetcode/tree/master/0863-all-nodes-distance-k-in-binary-tree) |
 | [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/lavdabade/leetcode/tree/master/0987-vertical-order-traversal-of-a-binary-tree) |
+| [1020-number-of-enclaves](https://github.com/lavdabade/leetcode/tree/master/1020-number-of-enclaves) |
 ## Binary Tree
 |  |
 | ------- |
@@ -108,6 +110,7 @@
 | [0662-maximum-width-of-binary-tree](https://github.com/lavdabade/leetcode/tree/master/0662-maximum-width-of-binary-tree) |
 | [0863-all-nodes-distance-k-in-binary-tree](https://github.com/lavdabade/leetcode/tree/master/0863-all-nodes-distance-k-in-binary-tree) |
 | [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/lavdabade/leetcode/tree/master/0987-vertical-order-traversal-of-a-binary-tree) |
+| [1020-number-of-enclaves](https://github.com/lavdabade/leetcode/tree/master/1020-number-of-enclaves) |
 ## Binary Lifting
 |  |
 | ------- |
@@ -158,4 +161,12 @@
 |  |
 | ------- |
 | [0714-best-time-to-buy-and-sell-stock-with-transaction-fee](https://github.com/lavdabade/leetcode/tree/master/0714-best-time-to-buy-and-sell-stock-with-transaction-fee) |
+## Union-Find
+|  |
+| ------- |
+| [1020-number-of-enclaves](https://github.com/lavdabade/leetcode/tree/master/1020-number-of-enclaves) |
+## Matrix
+|  |
+| ------- |
+| [1020-number-of-enclaves](https://github.com/lavdabade/leetcode/tree/master/1020-number-of-enclaves) |
 <!---LeetCode Topics End-->
