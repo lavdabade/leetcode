@@ -12,6 +12,35 @@ public:
     bool isMatch(string s, string p) {
         int n = s.size();
         int m = p.size();
+        vector<int> prev(m+1, 0);
+        for(int j=0; j<=m; j++) prev[j] = isAllStars(j, m, p);
+        for(int i=n-1; i>=0; i--) {
+            vector<int> curr(m+1, 0);
+            for(int j=m-1; j>=0; j--) {
+                if(s[i] == p[j] || p[j] == '?') curr[j] = prev[j+1];
+                else if(p[j] == '*') curr[j] = (prev[j] || curr[j+1]);
+                else curr[j] = false; 
+            }
+            prev = curr;
+        }
+        return prev[0];
+    }
+};
+
+class Solution_Tabulation {
+private:
+    bool isAllStars(int idx, int n, string &s) {
+        while(idx < n) {
+            if(s[idx] != '*') return false;
+            idx++;
+        }
+        return true;
+    }
+
+public:
+    bool isMatch(string s, string p) {
+        int n = s.size();
+        int m = p.size();
         vector<vector<int>> dp(n+1, vector<int>(m+1, 0));
         for(int j=0; j<=m; j++) dp[n][j] = isAllStars(j, m, p);
         for(int i=n-1; i>=0; i--) {
