@@ -8,6 +8,33 @@ private:
         return true;
     }
 
+public:
+    bool isMatch(string s, string p) {
+        int n = s.size();
+        int m = p.size();
+        vector<vector<int>> dp(n+1, vector<int>(m+1, 0));
+        for(int j=0; j<=m; j++) dp[n][j] = isAllStars(j, m, p);
+        for(int i=n-1; i>=0; i--) {
+            for(int j=m-1; j>=0; j--) {
+                if(s[i] == p[j] || p[j] == '?') dp[i][j] = dp[i+1][j+1];
+                else if(p[j] == '*') dp[i][j] = (dp[i+1][j] || dp[i][j+1]);
+                else dp[i][j] = false; 
+            }
+        }
+        return dp[0][0];
+    }
+};
+
+class Solution_Memoisation {
+private:
+    bool isAllStars(int idx, int n, string &s) {
+        while(idx < n) {
+            if(s[idx] != '*') return false;
+            idx++;
+        }
+        return true;
+    }
+
     bool isMatch(int i, int j, int n, int m, string &s, string &p, vector<vector<int>> &dp) {
         if(i == n) return isAllStars(j, m, p);
         if(j == m) return false;
