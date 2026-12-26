@@ -15,6 +15,7 @@
 |  |
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/lavdabade/leetcode/tree/master/0003-longest-substring-without-repeating-characters) |
+| [0072-edit-distance](https://github.com/lavdabade/leetcode/tree/master/0072-edit-distance) |
 | [0115-distinct-subsequences](https://github.com/lavdabade/leetcode/tree/master/0115-distinct-subsequences) |
 | [1092-shortest-common-supersequence](https://github.com/lavdabade/leetcode/tree/master/1092-shortest-common-supersequence) |
 | [1143-longest-common-subsequence](https://github.com/lavdabade/leetcode/tree/master/1143-longest-common-subsequence) |
@@ -159,6 +160,7 @@
 ## Dynamic Programming
 |  |
 | ------- |
+| [0072-edit-distance](https://github.com/lavdabade/leetcode/tree/master/0072-edit-distance) |
 | [0115-distinct-subsequences](https://github.com/lavdabade/leetcode/tree/master/0115-distinct-subsequences) |
 | [0188-best-time-to-buy-and-sell-stock-iv](https://github.com/lavdabade/leetcode/tree/master/0188-best-time-to-buy-and-sell-stock-iv) |
 | [0309-best-time-to-buy-and-sell-stock-with-cooldown](https://github.com/lavdabade/leetcode/tree/master/0309-best-time-to-buy-and-sell-stock-with-cooldown) |
