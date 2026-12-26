@@ -15,6 +15,7 @@
 |  |
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/lavdabade/leetcode/tree/master/0003-longest-substring-without-repeating-characters) |
+| [0044-wildcard-matching](https://github.com/lavdabade/leetcode/tree/master/0044-wildcard-matching) |
 | [0072-edit-distance](https://github.com/lavdabade/leetcode/tree/master/0072-edit-distance) |
 | [0115-distinct-subsequences](https://github.com/lavdabade/leetcode/tree/master/0115-distinct-subsequences) |
 | [1092-shortest-common-supersequence](https://github.com/lavdabade/leetcode/tree/master/1092-shortest-common-supersequence) |
@@ -48,6 +49,7 @@
 |  |
 | ------- |
 | [0002-add-two-numbers](https://github.com/lavdabade/leetcode/tree/master/0002-add-two-numbers) |
+| [0044-wildcard-matching](https://github.com/lavdabade/leetcode/tree/master/0044-wildcard-matching) |
 ## Stack
 |  |
 | ------- |
@@ -160,6 +162,7 @@
 ## Dynamic Programming
 |  |
 | ------- |
+| [0044-wildcard-matching](https://github.com/lavdabade/leetcode/tree/master/0044-wildcard-matching) |
 | [0072-edit-distance](https://github.com/lavdabade/leetcode/tree/master/0072-edit-distance) |
 | [0115-distinct-subsequences](https://github.com/lavdabade/leetcode/tree/master/0115-distinct-subsequences) |
 | [0188-best-time-to-buy-and-sell-stock-iv](https://github.com/lavdabade/leetcode/tree/master/0188-best-time-to-buy-and-sell-stock-iv) |
@@ -170,6 +173,7 @@
 ## Greedy
 |  |
 | ------- |
+| [0044-wildcard-matching](https://github.com/lavdabade/leetcode/tree/master/0044-wildcard-matching) |
 | [0714-best-time-to-buy-and-sell-stock-with-transaction-fee](https://github.com/lavdabade/leetcode/tree/master/0714-best-time-to-buy-and-sell-stock-with-transaction-fee) |
 ## Union-Find
 |  |
