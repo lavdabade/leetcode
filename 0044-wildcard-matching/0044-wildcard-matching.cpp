@@ -1,0 +1,53 @@
+class Solution {
+private:
+    bool isAllStars(int idx, int n, string &s) {
+        while(idx < n) {
+            if(s[idx] != '*') return false;
+            idx++;
+        }
+        return true;
+    }
+
+    bool isMatch(int i, int j, int n, int m, string &s, string &p, vector<vector<int>> &dp) {
+        if(i == n) return isAllStars(j, m, p);
+        if(j == m) return false;
+        if(dp[i][j] != -1) return dp[i][j];
+        if(s[i] == p[j] || p[j] == '?') return dp[i][j] = isMatch(i+1, j+1, n, m, s, p, dp);
+        if(p[j] == '*') return dp[i][j] = (isMatch(i+1, j, n, m, s, p, dp) || isMatch(i, j+1, n, m, s, p, dp));
+        return dp[i][j] = false; 
+    }
+
+public:
+    bool isMatch(string s, string p) {
+        int n = s.size();
+        int m = p.size();
+        vector<vector<int>> dp(n, vector<int>(m, -1));
+        return isMatch(0, 0, n, m, s, p, dp);
+    }
+};
+
+class Solution_Recursion {
+private:
+    bool isAllStars(int idx, int n, string &s) {
+        while(idx < n) {
+            if(s[idx] != '*') return false;
+            idx++;
+        }
+        return true;
+    }
+
+    bool isMatch(int i, int j, int n, int m, string &s, string &p) {
+        if(i == n) return isAllStars(j, m, p);
+        if(j == m) return false;
+        if(s[i] == p[j] || p[j] == '?') return isMatch(i+1, j+1, n, m, s, p);
+        if(p[j] == '*') return (isMatch(i+1, j, n, m, s, p) || isMatch(i, j+1, n, m, s, p));
+        return false; 
+    }
+
+public:
+    bool isMatch(string s, string p) {
+        int n = s.size();
+        int m = p.size();
+        return isMatch(0, 0, n, m, s, p);
+    }
+};
