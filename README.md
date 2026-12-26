@@ -15,6 +15,7 @@
 |  |
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/lavdabade/leetcode/tree/master/0003-longest-substring-without-repeating-characters) |
+| [1143-longest-common-subsequence](https://github.com/lavdabade/leetcode/tree/master/1143-longest-common-subsequence) |
 ## Sliding Window
 |  |
 | ------- |
@@ -159,6 +160,7 @@
 | [0188-best-time-to-buy-and-sell-stock-iv](https://github.com/lavdabade/leetcode/tree/master/0188-best-time-to-buy-and-sell-stock-iv) |
 | [0309-best-time-to-buy-and-sell-stock-with-cooldown](https://github.com/lavdabade/leetcode/tree/master/0309-best-time-to-buy-and-sell-stock-with-cooldown) |
 | [0714-best-time-to-buy-and-sell-stock-with-transaction-fee](https://github.com/lavdabade/leetcode/tree/master/0714-best-time-to-buy-and-sell-stock-with-transaction-fee) |
+| [1143-longest-common-subsequence](https://github.com/lavdabade/leetcode/tree/master/1143-longest-common-subsequence) |
 ## Greedy
 |  |
 | ------- |
@@ -179,4 +181,8 @@
 |  |
 | ------- |
 | [0210-course-schedule-ii](https://github.com/lavdabade/leetcode/tree/master/0210-course-schedule-ii) |
+## Longest Common Subsequence
+|  |
+| ------- |
+| [1143-longest-common-subsequence](https://github.com/lavdabade/leetcode/tree/master/1143-longest-common-subsequence) |
 <!---LeetCode Topics End-->
