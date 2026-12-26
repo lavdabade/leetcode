@@ -7,6 +7,7 @@
 | [0001-two-sum](https://github.com/lavdabade/leetcode/tree/master/0001-two-sum) |
 | [0003-longest-substring-without-repeating-characters](https://github.com/lavdabade/leetcode/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/lavdabade/leetcode/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
+| [0139-word-break](https://github.com/lavdabade/leetcode/tree/master/0139-word-break) |
 | [0169-majority-element](https://github.com/lavdabade/leetcode/tree/master/0169-majority-element) |
 | [0349-intersection-of-two-arrays](https://github.com/lavdabade/leetcode/tree/master/0349-intersection-of-two-arrays) |
 | [0863-all-nodes-distance-k-in-binary-tree](https://github.com/lavdabade/leetcode/tree/master/0863-all-nodes-distance-k-in-binary-tree) |
@@ -18,6 +19,7 @@
 | [0044-wildcard-matching](https://github.com/lavdabade/leetcode/tree/master/0044-wildcard-matching) |
 | [0072-edit-distance](https://github.com/lavdabade/leetcode/tree/master/0072-edit-distance) |
 | [0115-distinct-subsequences](https://github.com/lavdabade/leetcode/tree/master/0115-distinct-subsequences) |
+| [0139-word-break](https://github.com/lavdabade/leetcode/tree/master/0139-word-break) |
 | [1092-shortest-common-supersequence](https://github.com/lavdabade/leetcode/tree/master/1092-shortest-common-supersequence) |
 | [1143-longest-common-subsequence](https://github.com/lavdabade/leetcode/tree/master/1143-longest-common-subsequence) |
 ## Sliding Window
@@ -29,6 +31,7 @@
 | ------- |
 | [0001-two-sum](https://github.com/lavdabade/leetcode/tree/master/0001-two-sum) |
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/lavdabade/leetcode/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
+| [0139-word-break](https://github.com/lavdabade/leetcode/tree/master/0139-word-break) |
 | [0169-majority-element](https://github.com/lavdabade/leetcode/tree/master/0169-majority-element) |
 | [0188-best-time-to-buy-and-sell-stock-iv](https://github.com/lavdabade/leetcode/tree/master/0188-best-time-to-buy-and-sell-stock-iv) |
 | [0309-best-time-to-buy-and-sell-stock-with-cooldown](https://github.com/lavdabade/leetcode/tree/master/0309-best-time-to-buy-and-sell-stock-with-cooldown) |
@@ -165,6 +168,7 @@
 | [0044-wildcard-matching](https://github.com/lavdabade/leetcode/tree/master/0044-wildcard-matching) |
 | [0072-edit-distance](https://github.com/lavdabade/leetcode/tree/master/0072-edit-distance) |
 | [0115-distinct-subsequences](https://github.com/lavdabade/leetcode/tree/master/0115-distinct-subsequences) |
+| [0139-word-break](https://github.com/lavdabade/leetcode/tree/master/0139-word-break) |
 | [0188-best-time-to-buy-and-sell-stock-iv](https://github.com/lavdabade/leetcode/tree/master/0188-best-time-to-buy-and-sell-stock-iv) |
 | [0309-best-time-to-buy-and-sell-stock-with-cooldown](https://github.com/lavdabade/leetcode/tree/master/0309-best-time-to-buy-and-sell-stock-with-cooldown) |
 | [0714-best-time-to-buy-and-sell-stock-with-transaction-fee](https://github.com/lavdabade/leetcode/tree/master/0714-best-time-to-buy-and-sell-stock-with-transaction-fee) |
@@ -196,4 +200,16 @@
 | ------- |
 | [1092-shortest-common-supersequence](https://github.com/lavdabade/leetcode/tree/master/1092-shortest-common-supersequence) |
 | [1143-longest-common-subsequence](https://github.com/lavdabade/leetcode/tree/master/1143-longest-common-subsequence) |
+## Trie
+|  |
+| ------- |
+| [0139-word-break](https://github.com/lavdabade/leetcode/tree/master/0139-word-break) |
+## Memoization
+|  |
+| ------- |
+| [0139-word-break](https://github.com/lavdabade/leetcode/tree/master/0139-word-break) |
+## Brute-Force Search
+|  |
+| ------- |
+| [0139-word-break](https://github.com/lavdabade/leetcode/tree/master/0139-word-break) |
 <!---LeetCode Topics End-->
