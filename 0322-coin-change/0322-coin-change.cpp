@@ -2,30 +2,6 @@ class Solution {
 public:
     int coinChange(vector<int>& coins, int amount) {
         int n = coins.size();
-        vector<vector<int>> dp(n+1, vector<int>(amount+1, INT_MAX));
-        dp[n][0] = 0;
-        for(int idx=n-1; idx>=0; idx--) {
-            for(int target=0; target<=amount; target++) {
-                int take = INT_MAX;
-                if(coins[idx] <= target) {
-                    int res = dp[idx][target-coins[idx]];
-                    if(res != INT_MAX) {
-                        take = 1 + res;
-                    }
-                }
-                int notTake = dp[idx+1][target];
-                dp[idx][target] = min(take, notTake);
-            }
-        }
-        if(dp[0][amount] == INT_MAX) return -1;
-        return dp[0][amount];
-    }
-};
-
-class Solution_Tabulation {
-public:
-    int coinChange(vector<int>& coins, int amount) {
-        int n = coins.size();
         vector<int> prev(amount+1, INT_MAX);
         prev[0] = 0;
         for(int idx=n-1; idx>=0; idx--) {
@@ -45,6 +21,30 @@ public:
         }
         if(prev[amount] == INT_MAX) return -1;
         return prev[amount];
+    }
+};
+
+class Solution_Tabulation {
+public:
+    int coinChange(vector<int>& coins, int amount) {
+        int n = coins.size();
+        vector<vector<int>> dp(n+1, vector<int>(amount+1, INT_MAX));
+        dp[n][0] = 0;
+        for(int idx=n-1; idx>=0; idx--) {
+            for(int target=0; target<=amount; target++) {
+                int take = INT_MAX;
+                if(coins[idx] <= target) {
+                    int res = dp[idx][target-coins[idx]];
+                    if(res != INT_MAX) {
+                        take = 1 + res;
+                    }
+                }
+                int notTake = dp[idx+1][target];
+                dp[idx][target] = min(take, notTake);
+            }
+        }
+        if(dp[0][amount] == INT_MAX) return -1;
+        return dp[0][amount];
     }
 };
 
