@@ -54,6 +54,7 @@
 |  |
 | ------- |
 | [0002-add-two-numbers](https://github.com/lavdabade/leetcode/tree/master/0002-add-two-numbers) |
+| [0062-unique-paths](https://github.com/lavdabade/leetcode/tree/master/0062-unique-paths) |
 ## Recursion
 |  |
 | ------- |
@@ -175,6 +176,7 @@
 |  |
 | ------- |
 | [0044-wildcard-matching](https://github.com/lavdabade/leetcode/tree/master/0044-wildcard-matching) |
+| [0062-unique-paths](https://github.com/lavdabade/leetcode/tree/master/0062-unique-paths) |
 | [0072-edit-distance](https://github.com/lavdabade/leetcode/tree/master/0072-edit-distance) |
 | [0115-distinct-subsequences](https://github.com/lavdabade/leetcode/tree/master/0115-distinct-subsequences) |
 | [0139-word-break](https://github.com/lavdabade/leetcode/tree/master/0139-word-break) |
@@ -253,4 +255,8 @@
 | ------- |
 | [0322-coin-change](https://github.com/lavdabade/leetcode/tree/master/0322-coin-change) |
 | [0518-coin-change-ii](https://github.com/lavdabade/leetcode/tree/master/0518-coin-change-ii) |
+## Combinatorics
+|  |
+| ------- |
+| [0062-unique-paths](https://github.com/lavdabade/leetcode/tree/master/0062-unique-paths) |
 <!---LeetCode Topics End-->
