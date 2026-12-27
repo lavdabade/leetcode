@@ -7,6 +7,33 @@ public:
         if(sum%2 != 0) return 0;
         sum /= 2;
         int n = nums.size();
+        vector<int> prev(sum+1, 0);
+        prev[0] = 1;
+        for(int idx=n-1; idx>=0; idx--) {
+            vector<int> curr(sum+1, 0);
+            for(int currSum=0; currSum<=sum; currSum++) {
+                int notTake = prev[currSum];
+                int take = 0;
+                if(nums[idx] <= currSum) {
+                    take = prev[currSum-nums[idx]];
+                }
+                curr[currSum] = take + notTake;
+            }
+            prev = curr;
+        }
+        return prev[sum];
+    }
+};
+
+class Solution_Tabulation {
+public:
+    int findTargetSumWays(vector<int>& nums, int target) {
+        int sum = accumulate(nums.begin(), nums.end(), 0);
+        if(abs(target) > sum) return 0;
+        sum += target;
+        if(sum%2 != 0) return 0;
+        sum /= 2;
+        int n = nums.size();
         vector<vector<int>> dp(n+1, vector<int>(sum+1, 0));
         dp[n][0] = 1;
         for(int idx=n-1; idx>=0; idx--) {
