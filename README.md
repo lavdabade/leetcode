@@ -31,6 +31,7 @@
 | ------- |
 | [0001-two-sum](https://github.com/lavdabade/leetcode/tree/master/0001-two-sum) |
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/lavdabade/leetcode/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
+| [0120-triangle](https://github.com/lavdabade/leetcode/tree/master/0120-triangle) |
 | [0139-word-break](https://github.com/lavdabade/leetcode/tree/master/0139-word-break) |
 | [0169-majority-element](https://github.com/lavdabade/leetcode/tree/master/0169-majority-element) |
 | [0188-best-time-to-buy-and-sell-stock-iv](https://github.com/lavdabade/leetcode/tree/master/0188-best-time-to-buy-and-sell-stock-iv) |
@@ -180,6 +181,7 @@
 | [0062-unique-paths](https://github.com/lavdabade/leetcode/tree/master/0062-unique-paths) |
 | [0072-edit-distance](https://github.com/lavdabade/leetcode/tree/master/0072-edit-distance) |
 | [0115-distinct-subsequences](https://github.com/lavdabade/leetcode/tree/master/0115-distinct-subsequences) |
+| [0120-triangle](https://github.com/lavdabade/leetcode/tree/master/0120-triangle) |
 | [0139-word-break](https://github.com/lavdabade/leetcode/tree/master/0139-word-break) |
 | [0188-best-time-to-buy-and-sell-stock-iv](https://github.com/lavdabade/leetcode/tree/master/0188-best-time-to-buy-and-sell-stock-iv) |
 | [0300-longest-increasing-subsequence](https://github.com/lavdabade/leetcode/tree/master/0300-longest-increasing-subsequence) |
