@@ -22,6 +22,32 @@ public:
     }
 };
 
+class Solution_Tabulation {
+public:
+    int coinChange(vector<int>& coins, int amount) {
+        int n = coins.size();
+        vector<int> prev(amount+1, INT_MAX);
+        prev[0] = 0;
+        for(int idx=n-1; idx>=0; idx--) {
+            vector<int> curr(amount+1, INT_MAX);
+            for(int target=0; target<=amount; target++) {
+                int take = INT_MAX;
+                if(coins[idx] <= target) {
+                    int res = curr[target-coins[idx]];
+                    if(res != INT_MAX) {
+                        take = 1 + res;
+                    }
+                }
+                int notTake = prev[target];
+                curr[target] = min(take, notTake);
+            }
+            prev = curr;
+        }
+        if(prev[amount] == INT_MAX) return -1;
+        return prev[amount];
+    }
+};
+
 class Solution_Memoisation {
 private:
     int coinChange(int idx, int target, int n, vector<int> &coins, vector<vector<int>> &dp) {
