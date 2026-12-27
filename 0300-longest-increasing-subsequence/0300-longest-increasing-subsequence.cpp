@@ -2,6 +2,26 @@ class Solution {
 public:
     int lengthOfLIS(vector<int>& nums) {
         int n = nums.size();
+        vector<int> dp(n+1, 1);
+        int ans = 1;
+        for(int idx=1; idx<n; idx++) {
+            for(int prevIdx=0; prevIdx<idx; prevIdx++) {
+                if(nums[idx] > nums[prevIdx]) {
+                    if(dp[idx] < dp[prevIdx] + 1) {
+                        dp[idx] = dp[prevIdx] + 1;
+                        ans = max(dp[idx], ans);
+                    }
+                }
+            }
+        }
+        return ans;
+    }
+};
+
+class Solution_SpaceOptimisation {
+public:
+    int lengthOfLIS(vector<int>& nums) {
+        int n = nums.size();
         vector<int> prev(n+1, 0);
         for(int idx=n-1; idx>=0; idx--) {
             vector<int> curr(n+1, 0);
