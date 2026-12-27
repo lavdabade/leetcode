@@ -2,6 +2,24 @@ class Solution {
 public:
     int minimumTotal(vector<vector<int>>& triangle) {
         int n = triangle.size();
+        vector<int> prev(n+1, 0);
+        for(int i=n-1; i>=0; i--) {
+            vector<int> curr(n+1, 0);
+            for(int j=i; j>=0; j--) {
+                int down = prev[j];
+                int right = prev[j+1];
+                curr[j] = triangle[i][j] + min(down, right);
+            }
+            prev = curr;
+        }
+        return prev[0];
+    }
+};
+
+class Solution_Tabulation {
+public:
+    int minimumTotal(vector<vector<int>>& triangle) {
+        int n = triangle.size();
         vector<vector<int>> dp(n+1, vector<int>(n+1, 0));
         for(int i=n-1; i>=0; i--) {
             for(int j=i; j>=0; j--) {
