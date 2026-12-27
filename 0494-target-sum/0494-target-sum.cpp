@@ -1,4 +1,29 @@
 class Solution {
+public:
+    int findTargetSumWays(vector<int>& nums, int target) {
+        int sum = accumulate(nums.begin(), nums.end(), 0);
+        if(abs(target) > sum) return 0;
+        sum += target;
+        if(sum%2 != 0) return 0;
+        sum /= 2;
+        int n = nums.size();
+        vector<vector<int>> dp(n+1, vector<int>(sum+1, 0));
+        dp[n][0] = 1;
+        for(int idx=n-1; idx>=0; idx--) {
+            for(int currSum=0; currSum<=sum; currSum++) {
+                int notTake = dp[idx+1][currSum];
+                int take = 0;
+                if(nums[idx] <= currSum) {
+                    take = dp[idx+1][currSum-nums[idx]];
+                }
+                dp[idx][currSum] = take + notTake;
+            }
+        }
+        return dp[0][sum];
+    }
+};
+
+class Solution_Memoisation {
 private:
     int findTargetSumWays(int idx, int sum, int n, vector<int> &nums, vector<vector<int>> &dp) {
         if(idx == n) {
