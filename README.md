@@ -40,6 +40,7 @@
 | [0485-max-consecutive-ones](https://github.com/lavdabade/leetcode/tree/master/0485-max-consecutive-ones) |
 | [0714-best-time-to-buy-and-sell-stock-with-transaction-fee](https://github.com/lavdabade/leetcode/tree/master/0714-best-time-to-buy-and-sell-stock-with-transaction-fee) |
 | [1020-number-of-enclaves](https://github.com/lavdabade/leetcode/tree/master/1020-number-of-enclaves) |
+| [1671-minimum-number-of-removals-to-make-mountain-array](https://github.com/lavdabade/leetcode/tree/master/1671-minimum-number-of-removals-to-make-mountain-array) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/lavdabade/leetcode/tree/master/2149-rearrange-array-elements-by-sign) |
 ## Linked List
 |  |
@@ -141,6 +142,7 @@
 | ------- |
 | [0300-longest-increasing-subsequence](https://github.com/lavdabade/leetcode/tree/master/0300-longest-increasing-subsequence) |
 | [0349-intersection-of-two-arrays](https://github.com/lavdabade/leetcode/tree/master/0349-intersection-of-two-arrays) |
+| [1671-minimum-number-of-removals-to-make-mountain-array](https://github.com/lavdabade/leetcode/tree/master/1671-minimum-number-of-removals-to-make-mountain-array) |
 ## Sorting
 |  |
 | ------- |
@@ -177,11 +179,13 @@
 | [0714-best-time-to-buy-and-sell-stock-with-transaction-fee](https://github.com/lavdabade/leetcode/tree/master/0714-best-time-to-buy-and-sell-stock-with-transaction-fee) |
 | [1092-shortest-common-supersequence](https://github.com/lavdabade/leetcode/tree/master/1092-shortest-common-supersequence) |
 | [1143-longest-common-subsequence](https://github.com/lavdabade/leetcode/tree/master/1143-longest-common-subsequence) |
+| [1671-minimum-number-of-removals-to-make-mountain-array](https://github.com/lavdabade/leetcode/tree/master/1671-minimum-number-of-removals-to-make-mountain-array) |
 ## Greedy
 |  |
 | ------- |
 | [0044-wildcard-matching](https://github.com/lavdabade/leetcode/tree/master/0044-wildcard-matching) |
 | [0714-best-time-to-buy-and-sell-stock-with-transaction-fee](https://github.com/lavdabade/leetcode/tree/master/0714-best-time-to-buy-and-sell-stock-with-transaction-fee) |
+| [1671-minimum-number-of-removals-to-make-mountain-array](https://github.com/lavdabade/leetcode/tree/master/1671-minimum-number-of-removals-to-make-mountain-array) |
 ## Union-Find
 |  |
 | ------- |
