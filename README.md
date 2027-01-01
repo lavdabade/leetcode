@@ -150,6 +150,7 @@
 ## Binary Search
 |  |
 | ------- |
+| [0278-first-bad-version](https://github.com/lavdabade/leetcode/tree/master/0278-first-bad-version) |
 | [0300-longest-increasing-subsequence](https://github.com/lavdabade/leetcode/tree/master/0300-longest-increasing-subsequence) |
 | [0349-intersection-of-two-arrays](https://github.com/lavdabade/leetcode/tree/master/0349-intersection-of-two-arrays) |
 | [1671-minimum-number-of-removals-to-make-mountain-array](https://github.com/lavdabade/leetcode/tree/master/1671-minimum-number-of-removals-to-make-mountain-array) |
@@ -270,4 +271,8 @@
 |  |
 | ------- |
 | [0062-unique-paths](https://github.com/lavdabade/leetcode/tree/master/0062-unique-paths) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/lavdabade/leetcode/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
