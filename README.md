@@ -12,6 +12,7 @@
 | [0349-intersection-of-two-arrays](https://github.com/lavdabade/leetcode/tree/master/0349-intersection-of-two-arrays) |
 | [0863-all-nodes-distance-k-in-binary-tree](https://github.com/lavdabade/leetcode/tree/master/0863-all-nodes-distance-k-in-binary-tree) |
 | [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/lavdabade/leetcode/tree/master/0987-vertical-order-traversal-of-a-binary-tree) |
+| [1796-second-largest-digit-in-a-string](https://github.com/lavdabade/leetcode/tree/master/1796-second-largest-digit-in-a-string) |
 ## String
 |  |
 | ------- |
@@ -22,6 +23,7 @@
 | [0139-word-break](https://github.com/lavdabade/leetcode/tree/master/0139-word-break) |
 | [1092-shortest-common-supersequence](https://github.com/lavdabade/leetcode/tree/master/1092-shortest-common-supersequence) |
 | [1143-longest-common-subsequence](https://github.com/lavdabade/leetcode/tree/master/1143-longest-common-subsequence) |
+| [1796-second-largest-digit-in-a-string](https://github.com/lavdabade/leetcode/tree/master/1796-second-largest-digit-in-a-string) |
 ## Sliding Window
 |  |
 | ------- |
